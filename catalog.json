@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "articles": [
+    {
+      "id": "loops",
+      "version": 1,
+      "title": {
+        "uk": "Цикли for і while: повторення без копіювання",
+        "ru": "Циклы for и while: повторение без копирования",
+        "en": "for and while loops: repetition without copy-paste"
+      },
+      "summary": {
+        "uk": "Порахувати всі монети, обійти всіх ворогів, відрахувати таймер — усе це цикли. Розбираємо for і while, break і continue та найпідступнішу помилку — нескінченний цикл.",
+        "ru": "Посчитать все монеты, обойти всех врагов, отсчитать таймер — всё это циклы.",
+        "en": "Counting coins, visiting every enemy, ticking a timer — all of these are loops."
+      },
+      "category": "programming",
+      "readingMinutes": 9,
+      "url": "packs/loops.json"
+    },
+    {
+      "id": "functions",
+      "version": 1,
+      "title": {
+        "uk": "Функції: як не писати одне й те саме двічі",
+        "ru": "Функции: как не писать одно и то же дважды",
+        "en": "Functions: never write the same thing twice"
+      },
+      "summary": {
+        "uk": "Удар по ворогу, підбір монети, лікування — дії, які гра виконує сотні разів. Функції дають їм ім’я, параметри й результат.",
+        "ru": "Удар по врагу, подбор монеты, лечение — действия, которые игра выполняет сотни раз.",
+        "en": "Hitting an enemy, picking up a coin, healing — actions a game repeats hundreds of times."
+      },
+      "category": "programming",
+      "readingMinutes": 9,
+      "url": "packs/functions.json"
+    }
+  ]
+}
